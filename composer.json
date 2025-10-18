@@ -2,7 +2,7 @@
     "name": "familiaa/minha-api-php",
     "autoload": {
         "psr-4": {
-            "APP\\": "src/"
+            "App\\": "src/"
         },
     "type": "project",
     "require": {
