@@ -1,0 +1,25 @@
+{
+    "name": "familiaa/minha-api-php",
+    "autoload": {
+        "psr-4": {
+            "APP\\": "src/"
+        },
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "vlucas/phpdotenv":"^5.5",
+        "firebase/php=jwt": "^6.0"
+    },
+    "scripts": {
+        "start": "php -S localhost:8080 -t public"
+    }
+    
+    },
+    "authors": [
+        {
+            "name": "Braz",
+            "email": "brazdanarantes@gmail.com"
+        }
+    ],
+    "require": {}
+}

@@ -1,0 +1,9 @@
+/vendor/
+/.env
+/.idea
+/.vscode
+/public/hot
+/storage/*.key
+.DS_Store
+node_modules/
+database/*.sqlite
